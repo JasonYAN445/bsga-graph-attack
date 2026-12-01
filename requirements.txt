@@ -1,0 +1,12 @@
+# Tested with Python 3.10 on CPU.
+torch==2.4.0
+torchvision==0.19.0
+# torch_scatter / torch_sparse wheels must match torch 2.4.0:
+#   pip install torch_scatter torch_sparse -f https://data.pyg.org/whl/torch-2.4.0+cpu.html
+torch_scatter
+torch_sparse
+torch_geometric
+deeprobust==0.2.11
+numpy<2
+scipy
+tqdm

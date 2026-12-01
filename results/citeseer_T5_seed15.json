@@ -1,0 +1,31 @@
+{
+  "dataset": "citeseer",
+  "n_targets": 160,
+  "beam_width": 5,
+  "seed": 15,
+  "max_steps": 20,
+  "n_targets_capped": 2,
+  "success_rate": {
+    "evasion": {
+      "BSGA": 0.53125,
+      "FGA": 0.51875,
+      "Nettack": 0.74375,
+      "RND": 0.35625,
+      "DICE": 0.36875
+    },
+    "poisoning": {
+      "BSGA": 0.71875,
+      "FGA": 0.64375,
+      "Nettack": 0.85,
+      "RND": 0.475,
+      "DICE": 0.4
+    }
+  },
+  "attack_seconds_per_target": {
+    "BSGA": 0.9690798416733741,
+    "FGA": 6.085999928414822,
+    "Nettack": 0.9409962952136993,
+    "RND": 0.0270697683095932,
+    "DICE": 0.0030278518795967104
+  }
+}

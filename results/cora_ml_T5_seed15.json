@@ -1,0 +1,31 @@
+{
+  "dataset": "cora_ml",
+  "n_targets": 160,
+  "beam_width": 5,
+  "seed": 15,
+  "max_steps": 20,
+  "n_targets_capped": 9,
+  "success_rate": {
+    "evasion": {
+      "BSGA": 0.79375,
+      "FGA": 0.75625,
+      "Nettack": 0.825,
+      "RND": 0.31875,
+      "DICE": 0.34375
+    },
+    "poisoning": {
+      "BSGA": 0.80625,
+      "FGA": 0.79375,
+      "Nettack": 0.9,
+      "RND": 0.4625,
+      "DICE": 0.38125
+    }
+  },
+  "attack_seconds_per_target": {
+    "BSGA": 2.9607195436954497,
+    "FGA": 24.148885969817638,
+    "Nettack": 5.467257501184941,
+    "RND": 0.059985384345054626,
+    "DICE": 0.0065480202436447145
+  }
+}
